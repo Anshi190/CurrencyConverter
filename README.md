@@ -7,8 +7,7 @@ A responsive and user-friendly Currency Converter web application built using **
 🔗 **Deployed Link:**  
 https://currencyconverter-h1gc.onrender.com
 
-Example:
-https://your-render-app.onrender.com
+
 
 ---
 
@@ -46,17 +45,7 @@ CurrencyConverter/
 
 ---
 
-## 📸 Preview
 
-> You can add a screenshot of your project here.
-
-Example:
-
-```
-assets/screenshot.png
-```
-
----
 
 ## ⚙️ Installation
 
